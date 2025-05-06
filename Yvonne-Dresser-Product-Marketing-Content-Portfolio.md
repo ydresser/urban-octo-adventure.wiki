@@ -1,8 +1,8 @@
 
 **Solution Briefs**
 * [Symantec Endpoint Security: Adaptive Protection to Automatically Customize and Maximize Security](https://drive.google.com/file/d/1hgNFVf44ePsXjP4jOx7byUAqZknHV4WT/view?usp=sharing) - 2019
-* Symantec: [[Security Considerations for Microsoft Office  Security](https://drive.google.com/file/d/16Mq0LkTilpRU6-YEtytvCf2RIEgkVWBE/view) ] - 2018
-* Citrix: [Enable Secure Remote Access to 3D Data Without Sacrificing Visual Performance ](https://drive.google.com/file/d/18lEvh6u7ZI70qf1_hd_l4QmfVukcMsby/view?usp=drive_link)- 2015
+* Symantec: [Security Considerations for Microsoft Office  Security](https://drive.google.com/file/d/16Mq0LkTilpRU6-YEtytvCf2RIEgkVWBE/view) ] - 2018
+* Citrix: [Enable Secure Remote Access to 3D Data Without Sacrificing Visual Performance (https://drive.google.com/file/d/18lEvh6u7ZI70qf1_hd_l4QmfVukcMsby/view?usp=drive_link)- 2015
 
 **White Papers**
 * Symantec: [Ten Active Directory Misconfigurations that Lead to Total Domain Compromise](https://drive.google.com/file/d/1pTU9AfS2mGt640th7KJYyqra6ujIxH_g/view?usp=sharing) - 2019
